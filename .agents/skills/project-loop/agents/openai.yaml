@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Loop"
+  short_description: "按版本规划和执行任务，支持断点恢复、独立复核和项目交接"
+  default_prompt: "使用 $project-loop 检查交接并按授权模式推进任务。"
